@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1001,
+  "structure": "umbrella",
+  "slug": "bestwebsitecreation-154",
+  "project": "web-design-services-australia-14e65b508fc9ec1386c04ee06665013af",
+  "parent_t1_ref": "bestwebsitecreation-014",
+  "node_role": "buffer",
+  "money_target": "bestwebsitecreation.com.au",
+  "primary_kw": "web design services australia",
+  "intended_url": "https://sites-e470-2.web.app/web-design-services-australia-14e65b508fc9ec1386c04ee06665013af/",
+  "tier": "T2",
+  "writeback_nonce": "e5ac08ef0d68b474",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/web-design-services-australia-014/",
+      "anchor": "Web Design Services Australia: A Practical Buyer Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
